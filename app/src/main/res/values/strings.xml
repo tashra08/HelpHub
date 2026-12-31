@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">HelpHub</string>
+    <string name="app_tagline">Every service you need, one tap away</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_nearby">Nearby</string>
+    <string name="nav_map">Map</string>
+    <string name="nav_vehicle">Vehicle</string>
+    <string name="call_999">Call 999</string>
+    <string name="search_hint">Search hospital, mechanic, ambulance…</string>
+    <string name="location_card_title">Your Area</string>
+    <string name="label_division">Division</string>
+    <string name="label_district">District</string>
+    <string name="label_upazila">Upazila</string>
+    <string name="use_gps">GPS</string>
+    <string name="all_upazilas">All Upazilas</string>
+    <string name="all_bangladesh">All Bangladesh</string>
+    <string name="quick_categories">Quick Services</string>
+    <string name="vehicle_help_title">Vehicle Help</string>
+    <string name="vehicle_help_subtitle">Roadside mechanics &amp; towing for Bike, Car, and Other</string>
+    <string name="emergency_hotlines">Emergency Hotlines</string>
+    <string name="nearby_services">Nearby Services</string>
+    <string name="no_services_found">No services found</string>
+    <string name="no_services_hint">Try changing your location, category, or search term.</string>
+    <string name="retry">Retry</string>
+    <string name="btn_call">Call</string>
+    <string name="btn_directions">Directions</string>
+    <string name="btn_details">Details</string>
+    <string name="btn_share">Share</string>
+    <string name="vehicle_bike">Bike</string>
+    <string name="vehicle_car">Car</string>
+    <string name="vehicle_other">Other</string>
+</resources>

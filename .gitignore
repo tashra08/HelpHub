@@ -1,0 +1,33 @@
+# Android / Gradle build artifacts
+*.iml
+.gradle/
+build/
+app/build/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Generated APKs, bundles & temporary build files
+*.apk
+*.ap_
+*.aab
+*.dex
+*.class
+bin/
+gen/
+out/
+
+# Local machine configuration (never commit personal SDK paths or private keys)
+local.properties
+
+# Android Studio / IntelliJ IDE files
+.idea/
+
+# Keystores & signing
+*.jks
+*.keystore
+
+# Logs & OS files
+*.log
+.DS_Store
+Thumbs.db
